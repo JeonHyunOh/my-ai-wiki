@@ -19,12 +19,23 @@ LLM에게 매번 같은 자료를 다시 읽히고 다시 설명하게 하는 �
 
 > 사람의 일은 자료를 고르고, 질문을 던지고, 의미를 생각하는 것. 나머지(요약·교차참조·일관성 유지)는 LLM의 일.
 
+## 가져가기 (1-click)
+
+이 레포는 **GitHub 템플릿 레포지토리**입니다. 본인 위키를 만드는 가장 쉬운 방법:
+
+1. 이 페이지 상단 초록색 **[Use this template] → Create a new repository** 클릭 → 본인 계정에 복사본 생성.
+   - 또는 CLI: `gh repo create <내-위키> --template JeonHyunOh/my-ai-wiki --private --clone`
+2. 생성된 레포를 `git clone` 해서 로컬로 가져옵니다.
+
+> 그냥 다운로드만 원하면 **Code → Download ZIP** 도 됩니다. (git 이력 없이 폴더만)
+
 ## 30초 시작
 
-1. **이 폴더를 통째로 복사**해 본인 작업 공간에 둡니다.
-2. `CLAUDE.md` 와 `index.md` 상단의 `<이름>` / `<주제>` 자리를 본인 것으로 치환합니다.
-3. `Concept/_example-concept.md` 견본을 읽어보고 **삭제**한 뒤, 첫 페이지를 작성합니다. (스켈레톤: `templates/page-template.md`)
-4. 새 페이지를 만들 때마다 `index.md`(라우팅)와 `log.md`(회차 로그)를 갱신합니다.
+복사본을 받았으면:
+
+1. `CLAUDE.md` 와 `index.md` 상단의 `<이름>` / `<주제>` 자리를 본인 것으로 치환합니다.
+2. `Concept/_example-concept.md` 견본을 읽어보고 **삭제**한 뒤, 첫 페이지를 작성합니다. (스켈레톤: `templates/page-template.md`)
+3. 새 페이지를 만들 때마다 `index.md`(라우팅)와 `log.md`(회차 로그)를 갱신합니다.
 
 그게 전부입니다. Claude Code로 이 폴더를 열면 `CLAUDE.md` 규약을 자동으로 인지하므로, **"이번 대화 정리해서 위키에 추가해줘"** 또는 **"raw/ 의 이 문서 읽고 위키로 정리해줘"** 라고 하면 됩니다.
 
